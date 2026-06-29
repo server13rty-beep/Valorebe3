@@ -1,0 +1,74 @@
+{
+  "name": "Prediction",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "description": "ID del usuario"
+    },
+    "currency": {
+      "type": "string",
+      "enum": [
+        "USD",
+        "EUR"
+      ],
+      "description": "Moneda"
+    },
+    "direction": {
+      "type": "string",
+      "enum": [
+        "up",
+        "down"
+      ],
+      "description": "Direcci\u00f3n de la predicci\u00f3n"
+    },
+    "amount": {
+      "type": "number",
+      "description": "Monto apostado en USDT"
+    },
+    "multiplier": {
+      "type": "number",
+      "description": "Multiplicador seleccionado"
+    },
+    "entry_rate": {
+      "type": "number",
+      "description": "Tasa al momento de abrir"
+    },
+    "close_rate": {
+      "type": "number",
+      "description": "Tasa al momento de cerrar"
+    },
+    "duration_minutes": {
+      "type": "number",
+      "description": "Duraci\u00f3n en minutos"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "won",
+        "lost",
+        "closed"
+      ],
+      "default": "active"
+    },
+    "profit_loss": {
+      "type": "number",
+      "description": "Ganancia o p\u00e9rdida",
+      "default": 0
+    },
+    "closed_at": {
+      "type": "string",
+      "description": "Fecha de cierre"
+    }
+  },
+  "required": [
+    "user_id",
+    "currency",
+    "direction",
+    "amount",
+    "multiplier",
+    "entry_rate",
+    "duration_minutes"
+  ]
+}

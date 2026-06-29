@@ -1,0 +1,33 @@
+{
+  "name": "Wallet",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "description": "ID del usuario"
+    },
+    "balance": {
+      "type": "number",
+      "description": "Saldo disponible en USDT",
+      "default": 0
+    },
+    "total_deposited": {
+      "type": "number",
+      "description": "Total depositado",
+      "default": 0
+    },
+    "total_withdrawn": {
+      "type": "number",
+      "description": "Total retirado",
+      "default": 0
+    },
+    "total_profit": {
+      "type": "number",
+      "description": "Ganancia total",
+      "default": 0
+    }
+  },
+  "required": [
+    "user_id"
+  ]
+}
